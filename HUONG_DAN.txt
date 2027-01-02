@@ -1,0 +1,50 @@
+﻿ENGLISH FLASHCARDS — BẢN TỐI ƯU CHO GITHUB PAGES
+================================================
+
+1. GIẢI NÉN VÀ ĐĂNG GITHUB
+- Giải nén ZIP. Bên trong có index.html, images/, audio/, pptx/, .nojekyll.
+- Sao lưu bản index.html cũ hoặc giữ commit cũ trước khi cập nhật.
+- Vào repository English_Flash_Cards, đúng nhánh/thư mục đang dùng cho GitHub Pages.
+- Đưa index.html và cả ba thư mục images, audio, pptx vào CÙNG CẤP với nhau.
+- Cách thuận tiện: dùng GitHub Desktop, mở repository đã clone, sao chép nội dung
+  ZIP vào thư mục repo, Commit và Push. Hoặc tải lên qua giao diện GitHub theo từng nhóm.
+- Không upload file ZIP nguyên vẹn và không đặt toàn bộ nội dung vào một thư mục con ngoài ý muốn.
+- Giữ các file khác đang cần cho repository; không cần xóa repo hoặc đổi URL.
+- Sau khi GitHub Pages cập nhật, mở đường dẫn đang dùng:
+  https://hlong93155-hub.github.io/English_Flash_Cards/
+- Thử chọn vài bài, bấm Tiếp, Hiện nghĩa, Nghe MP3 và Tải PowerPoint.
+- Nếu đang xem bản cũ, thử Ctrl+F5 hoặc mở cửa sổ riêng tư.
+
+2. SAU NÀY THAY ẢNH VÀ XUẤT HTML
+- Vẫn dùng chức năng chọn ảnh hoặc kéo thả ảnh trong website.
+- Khi nhấn Xuất index.html, các ảnh mới chọn từ máy được đưa vào HTML (nén WebP
+  83% nếu khả thi và nhỏ hơn ảnh gốc), còn các ảnh/MP3/PPT gốc vẫn là đường dẫn tương đối.
+- Đưa riêng file index.html xuất mới lên đúng thư mục repo, GIỮ nguyên images/, audio/, pptx/.
+- Nếu muốn mở trên máy, để file index.html cạnh ba thư mục tài nguyên.
+- Thẻ từ vựng tự thêm trên trình duyệt vẫn dùng chức năng xuất dữ liệu JSON riêng.
+- Lần nâng cấp lớn sau này có thể tách và nén tiếp các ảnh mới thêm vào HTML.
+
+3. KẾT QUẢ
+- HTML gốc: 63,711,012 byte.
+- HTML mới: 112,814 byte (giảm 99.82%).
+- Tổng dữ liệu website mới (không ZIP, không gồm hướng dẫn): 25,625,558 byte.
+- Ước tính dữ liệu tải ngay ở bài mở mặc định gồm HTML + ảnh hiện tại + ảnh kế: 143,566 byte,
+  chưa tính HTTP headers hoặc tài nguyên ảnh trực tuyến không có trong file.
+- 248 thẻ, 19 bài học, 24 nhóm dữ liệu; 7 ảnh đã tùy chỉnh.
+- 231 tham chiếu ảnh -> 204 tệp ảnh duy nhất (WebP 83%, cạnh dài tối đa 1280,
+  giữ tỷ lệ; SVG giữ nguyên).
+- 166 MP3 và 5 PPTX: giữ nguyên byte gốc.
+- Chỉ tải ảnh đang xem và tải trước ảnh kế tiếp trong cùng mục; chỉ tải MP3/PPTX khi cần.
+- Dữ liệu từ vựng dạng chữ vẫn nằm trong HTML để tìm kiếm và menu hoạt động như trước.
+
+4. KIỂM THỬ
+- Cú pháp JavaScript: đạt.
+- So sánh metadata thẻ, mapping âm thanh, ảnh tùy chỉnh và cấu trúc dữ liệu gốc: khớp.
+- Kiểm tra toàn bộ 376 đường dẫn nội bộ qua máy chủ HTTP: đạt, đúng byte đã đóng gói.
+- Kiểm tra ảnh WebP mở được và đúng kích thước mong đợi: đạt.
+- Kiểm tra MP3/PPTX giữ nguyên byte: đạt.
+- Mô phỏng DOM bằng Node.js: kiểm tra chọn cả 19 bài, chuyển thẻ, hiện nghĩa,
+  đường dẫn MP3/PPTX, xuất và mở lại HTML, thêm/khôi phục ảnh tùy chỉnh: đạt.
+- Chưa chạy được Chromium trong môi trường thực thi (thiếu binary). Chưa xác nhận
+  giao diện bằng trình duyệt thật, âm thanh phát trên điện thoại hoặc tốc độ GitHub thực tế.
+  Hãy kiểm tra theo bước 1 sau khi deploy.
