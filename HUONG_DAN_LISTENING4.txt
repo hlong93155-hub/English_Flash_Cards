@@ -1,0 +1,1 @@
+Copy all contents into existing repository root. Replace index.html, merge images/audio/pptx. Commit and push. Audio: offline synthetic British English female variant, 135 wpm. Original PPT included.
