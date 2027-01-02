@@ -1,1 +1,3 @@
-Copy all contents into existing repository root. Replace index.html, merge images/audio/pptx. Commit and push. Audio: offline synthetic British English female variant, 135 wpm. Original PPT included.
+﻿Grade 3 / Starters 2 / Listening 4
+Giải nén toàn bộ vào thư mục gốc English_Flash_Cards. Ghi đè index.html, gộp thư mục images/audio/pptx. Sau đó Commit và Push origin.
+12 thẻ đã khớp ảnh với đúng vùng cắt trong PPT. 16 file MP3 gốc, bảo toàn giọng cũ.
